@@ -1,6 +1,6 @@
 cask "facebook-messenger-app" do
-  version "1.6.0,20261201"
-  sha256 "db4a516894f175da4e5bf9b2cb623aba303113c8fdcd4266efd6beb3ce65f07a"
+  version "1.6.0,20261206"
+  sha256 "03718a6b0fdb5c74726be71c5895b5ba99bb1afcbe627dcec7afe76c1b572650"
 
   url "https://github.com/KHeresy/FacebookMessengerApp/releases/download/v#{version.csv.first}%2B#{version.csv.second}/Facebook.Messenger-#{version.csv.first}-arm64.dmg"
   name "Facebook Messenger App"
